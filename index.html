@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Penilaian Esai: Puasa</title>
+<meta name="description" content="Penilaian esai materi puasa Ramadan untuk siswa kelas 4 MI. 5 soal uraian dengan penilaian oleh guru.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8C%99%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#fdf1de;--card:#fffaf0;--ink:#3b2314;--muted:#7a5d49;--line:#efd9b8;--pri:#c2501f;--onpri:#fff;--sun:#f2b134;--sky:#fbe3c2;--ok:#1f7a4c;--okbg:#dcf2e4;--bad:#b3392f;--badbg:#fbe1dc;--hd:#1b2a63;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1733;--card:#18224a;--ink:#f4efe0;--muted:#aab3d6;--line:#2c3a73;--pri:#f2b134;--onpri:#1b1400;--sun:#f2b134;--sky:#22306a;--ok:#7be0ae;--okbg:#143a33;--bad:#ff9a8f;--badbg:#44222b;--hd:#0a1230;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1733;--card:#18224a;--ink:#f4efe0;--muted:#aab3d6;--line:#2c3a73;--pri:#f2b134;--onpri:#1b1400;--sun:#f2b134;--sky:#22306a;--ok:#7be0ae;--okbg:#143a33;--bad:#ff9a8f;--badbg:#44222b;--hd:#0a1230;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Trebuchet MS",system-ui,sans-serif;line-height:1.5}
+main{max-width:620px;margin:0 auto;padding:14px 16px 40px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:2rem;line-height:1.15;margin:.2em 0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;line-height:1.35;margin:.3em 0 .8em}
+p{margin:.4em 0}
+.card{background:var(--card);border-radius:26px;padding:20px;margin:14px 0;box-shadow:0 6px 0 var(--line)}
+.muted{color:var(--muted);font-size:.92rem}
+.hero{text-align:center;background:var(--hd);color:#f4efe0;border-radius:26px;padding:14px 14px 20px}
+.hero svg{width:100%;max-width:340px;height:auto}
+.hero .muted{color:#c9d2f2}
+button,select,input{font:inherit;color:inherit}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:999px;background:var(--pri);color:var(--onpri);font-weight:800;font-size:1.05rem;cursor:pointer;margin-top:12px;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.btn.alt{background:var(--sun);color:#3b2a00}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible,select:focus-visible,.role:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.roles{display:grid;grid-template-columns:1fr;gap:12px;margin-top:14px}
+.role{display:flex;align-items:center;gap:14px;padding:16px 18px;border:0;border-radius:22px;background:var(--card);cursor:pointer;text-align:left;font-weight:800;font-size:1.1rem;box-shadow:0 5px 0 var(--line)}
+.role i{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--sky);font-style:normal;font-size:1.9rem}
+.role:hover{box-shadow:0 5px 0 var(--pri)}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;padding:13px;border:2px solid var(--line);border-radius:16px;background:var(--bg);font-size:1rem}
+.kelas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kelas button{padding:13px;border:2px solid var(--line);border-radius:999px;background:var(--bg);font-weight:800;font-size:1.1rem;cursor:pointer}
+.kelas button.on{background:var(--pri);color:var(--onpri);border-color:var(--pri)}
+.err{color:var(--bad);font-size:.9rem;margin-top:6px;min-height:1.2em}
+.top{display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:.9rem}
+.top span:first-child{background:var(--hd);color:#f4efe0;padding:4px 12px;border-radius:999px}
+.top span:last-child{background:var(--sun);color:#3b2a00;padding:4px 12px;border-radius:999px}
+.bar{height:12px;background:var(--line);border-radius:999px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--sun));width:0;transition:width .3s;border-radius:999px}
+.pic{display:grid;place-items:center;width:130px;height:130px;margin:-6px auto 10px;border-radius:50%;background:var(--sky);border:6px solid var(--sun);font-size:4.4rem}
+#q{text-align:center}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 14px 10px 10px;margin:10px 0;background:var(--bg);border:2px solid var(--line);border-radius:999px;font-size:1.02rem;cursor:pointer}
+.opt .lt{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--hd);color:#f4efe0;font-weight:800}
+.opt .tx{flex:1;line-height:1.3}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.opt.ok .lt{background:var(--ok);color:#fff}
+.opt.bad .lt{background:var(--bad);color:#fff}
+.opt:disabled{cursor:default}
+.exp{margin-top:12px;padding:12px 16px;border-radius:18px;background:var(--sky);font-size:.96rem}
+.score{font-family:Georgia,serif;font-size:3.6rem;font-weight:800;color:var(--pri);line-height:1;text-align:center}
+.stars{text-align:center;font-size:2.2rem;margin:6px 0}
+.hide{display:none}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat div{background:var(--sky);border-radius:16px;padding:8px 4px;font-size:.85rem}
+.stat b{display:block;font-size:1.5rem;color:var(--pri)}
+.row{border-top:1px solid var(--line);padding:10px 0}
+.row .h{display:flex;justify-content:space-between;gap:8px;font-weight:700}
+.tag{display:inline-block;padding:1px 10px;border-radius:999px;background:var(--sun);color:#3b2a00;font-size:.82rem;margin-left:6px}
+details{margin-top:6px}
+summary{cursor:pointer;color:var(--pri);font-weight:700;font-size:.92rem}
+.ans{font-size:.9rem;padding:6px 0;border-top:1px dashed var(--line)}
+.ans.ok b{color:var(--ok)}.ans.bad b{color:var(--bad)}
+.del{border:0;background:none;color:var(--bad);font-weight:700;cursor:pointer;font-size:.88rem;padding:4px 0}
+.bounce{animation:b .5s}
+@keyframes b{0%{transform:scale(1)}40%{transform:scale(1.04)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.bounce{animation:none}}
+
+textarea.ta{width:100%;min-height:150px;padding:13px;border:2px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;resize:vertical;line-height:1.5}
+textarea.ta:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.cnt{text-align:right;font-size:.82rem;color:var(--muted);margin-top:4px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sub{font-size:.85rem;color:var(--muted);text-align:center;margin:-4px 0 10px}
+.jw{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:9px 12px;margin:6px 0;font-size:.93rem}
+.pd{font-size:.85rem;color:var(--muted)}
+.nl{display:flex;align-items:center;gap:8px;margin:6px 0 10px;font-size:.9rem;font-weight:700}
+.nl input{width:84px;padding:8px;border-radius:12px}
+.qs{font-weight:700;margin-top:10px}
+</style>
+</head>
+<body>
+<main>
+<section id="s-role">
+  <div class="hero">
+    <svg viewBox="0 0 340 190" role="img" aria-label="Lampion Ramadan dengan bulan sabit dan bintang">
+      <g fill="#f6e08a"><circle cx="40" cy="30" r="3"/><circle cx="95" cy="62" r="2.5"/><circle cx="250" cy="28" r="3"/><circle cx="305" cy="70" r="2.5"/><circle cx="22" cy="110" r="2"/><circle cx="320" cy="130" r="2"/></g>
+      <path d="M268 40a24 24 0 1 0 16 42a19 19 0 1 1-16-42z" fill="#f2b134"/>
+      <line x1="170" y1="0" x2="170" y2="36" stroke="#f2b134" stroke-width="3"/>
+      <path d="M150 36h40l-6 12h-28z" fill="#f2b134"/>
+      <path d="M146 48h48l10 22v58l-10 20h-48l-10-20V70z" fill="#c2501f" stroke="#f2b134" stroke-width="4"/>
+      <path d="M156 56h28l6 16v54l-6 14h-28l-6-14V72z" fill="#ffd978"/>
+      <path d="M170 70l5 10 11 1-8 8 2 11-10-6-10 6 2-11-8-8 11-1z" fill="#c2501f"/>
+      <rect x="148" y="146" width="44" height="8" rx="3" fill="#f2b134"/>
+      <path d="M156 154l-4 16M170 154v22M184 154l4 16" stroke="#f2b134" stroke-width="3" stroke-linecap="round"/>
+      <g><line x1="70" y1="0" x2="70" y2="70" stroke="#f2b134" stroke-width="2"/><rect x="58" y="70" width="24" height="38" rx="8" fill="#ffd978" stroke="#f2b134" stroke-width="3"/><rect x="62" y="64" width="16" height="8" rx="2" fill="#f2b134"/></g>
+      <g><line x1="270" y1="100" x2="270" y2="110" stroke="#f2b134" stroke-width="2"/><rect x="258" y="110" width="24" height="38" rx="8" fill="#ffd978" stroke="#f2b134" stroke-width="3"/><rect x="262" y="104" width="16" height="8" rx="2" fill="#f2b134"/></g>
+    </svg>
+    <h1>Penilaian Esai Puasa</h1>
+    <p class="muted">5 soal uraian, kelas 4 MI. Siapa kamu hari ini?</p>
+  </div>
+  <div class="roles">
+    <button class="role" id="r-siswa"><i>🎒</i>Siswa</button>
+    <button class="role" id="r-guru"><i>👩‍🏫</i>Guru</button>
+  </div>
+</section>
+
+<section id="s-form" class="hide">
+  <div class="card">
+    <h2>Isi datamu dulu ya</h2>
+    <label for="nama">Nama lengkap</label>
+    <input id="nama" type="text" maxlength="40" autocomplete="off" placeholder="Contoh: Aisyah">
+    <label>Kelas</label>
+    <div class="kelas"><button type="button" data-k="4A">4A</button><button type="button" data-k="4B">4B</button></div>
+    <div class="err" id="f-err"></div>
+    <button class="btn" id="mulai">Mulai mengerjakan</button>
+    <button class="btn ghost" data-back>Kembali</button>
+  </div>
+</section>
+
+<section id="s-quiz" class="hide">
+  <div class="top"><span id="no"></span><span id="nm"></span></div>
+  <div class="bar"><i id="pg"></i></div>
+  <div class="card">
+    <div class="pic" id="pic" aria-hidden="true"></div>
+    <h2 id="q"></h2>
+    <p class="sub" id="hint"></p>
+    <label for="ta" class="hide">Jawabanmu</label>
+    <textarea class="ta" id="ta" maxlength="350" placeholder="Tulis jawabanmu di sini…"></textarea>
+    <div class="cnt" id="cnt"></div>
+    <div class="err" id="q-err"></div>
+    <div class="nav"><button class="btn ghost" id="prev">Sebelumnya</button><button class="btn" id="next">Lanjut</button></div>
+  </div>
+</section>
+
+<section id="s-end" class="hide">
+  <div class="card">
+    <p class="muted" id="who" style="text-align:center"></p>
+    <div class="stars">🌟</div>
+    <h2 style="text-align:center">Jawabanmu sudah selesai!</h2>
+    <p style="text-align:center">Salin kode di bawah, lalu tempel di komentar Padlet agar gurumu bisa menilai.</p>
+    <label for="kode">Kode jawabanmu</label>
+    <textarea class="ta" id="kode" readonly rows="4" style="min-height:90px"></textarea>
+    <button class="btn alt" id="salin">Salin kode</button>
+    <button class="btn ghost" data-back>Selesai</button>
+  </div>
+</section>
+
+<section id="s-pass" class="hide">
+  <div class="card">
+    <h2>Masuk sebagai guru</h2>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="off" placeholder="Masukkan password">
+    <div class="err" id="pw-err"></div>
+    <button class="btn" id="pw-ok">Masuk</button>
+    <button class="btn ghost" data-back>Kembali</button>
+  </div>
+</section>
+
+<section id="s-guru" class="hide">
+  <div class="card">
+    <h2>Jawaban siswa</h2>
+    <p class="muted">Tempel kode jawaban siswa, lalu beri nilai tiap soal (0 sampai 20). Nilai tersimpan di perangkat ini.</p>
+    <div class="kelas" id="g-filter"><button data-f="all" class="on">Semua</button><button data-f="4A">4A</button><button data-f="4B">4B</button></div>
+    <div class="stat" style="margin-top:14px"><div><b id="g-n">0</b>siswa</div><div><b id="g-d">0</b>sudah dinilai</div><div><b id="g-avg">0</b>rata-rata</div></div>
+    <label for="kd">Tempel kode (satu kode per baris)</label>
+    <textarea class="ta" id="kd" rows="3" style="min-height:90px"></textarea>
+    <button class="btn alt" id="kd-ok">Tampilkan jawaban</button>
+    <div class="err" id="kd-err"></div>
+    <div id="g-list" style="margin-top:10px"></div>
+    <button class="btn ghost" data-back>Kembali</button>
+  </div>
+</section>
+</main>
+
+<script>
+var Q=[
+{p:"📖",q:"Jelaskan pengertian puasa menurut bahasa dan menurut syariat. Apa tujuan ibadah puasa?",h:"Tulis tiga hal: arti bahasa, arti menurut syariat, dan tujuan.",g:"Bahasa: menahan. Syariat: menahan diri dari makan, minum, dan hal yang membatalkan, dari terbit fajar sampai terbenam matahari, dengan niat karena Allah Swt. Tujuan: membentuk pribadi muslim yang bertakwa (QS. Al-Baqarah: 183)."},
+{p:"✅",q:"Sebutkan syarat wajib puasa. Mengapa anak yang belum balig belum diwajibkan berpuasa? Apa bedanya syarat wajib dengan syarat sah?",h:"Jawab dengan kalimat sendiri, jangan hanya menyalin.",g:"Syarat wajib: Islam, balig, berakal sehat, kuat berpuasa. Anak belum balig belum memenuhi salah satu syarat wajib. Syarat wajib menentukan seseorang terkena kewajiban puasa, sedangkan syarat sah menentukan puasanya diterima (Islam, berakal sehat, suci dari haid dan nifas, berpuasa di waktu yang diperbolehkan)."},
+{p:"🌙",q:"Sebutkan dua rukun puasa. Kapan waktu niat puasa Ramadan dilakukan, dan bagaimana cara berniat?",h:"Sebutkan waktunya dengan jelas.",g:"Rukun: (1) niat di malam hari, (2) menahan diri dari hal yang membatalkan dari terbit fajar sampai terbenam matahari. Niat dilakukan sejak masuk waktu Magrib sampai sebelum Subuh. Niat cukup dalam hati, melafazkannya hukumnya sunah."},
+{p:"🤔",q:"Dina lupa lalu minum saat berpuasa. Rani sengaja makan saat berpuasa. Bagaimana hukum puasa masing-masing, dan apa yang harus dilakukan Rani?",h:"Bandingkan keduanya dan beri alasan.",g:"Dina: puasanya tidak batal karena lupa, ia melanjutkan puasa. Rani: puasanya batal karena sengaja makan, ia berdosa dan tetap wajib mengganti puasa di hari lain."},
+{p:"🚗",q:"Siapa saja yang boleh meninggalkan puasa Ramadan? Apakah mereka berdosa, dan apa yang harus mereka lakukan setelahnya?",h:"Sebutkan minimal tiga golongan.",g:"Orang sakit yang tidak kuat berpuasa, musafir (perjalanan jauh), ibu hamil dan menyusui, serta orang tua yang tidak kuat. Mereka tidak berdosa, tetapi tetap harus mengganti puasa yang ditinggalkan."}
+];
+var MAX=20;
+function $(i){return document.getElementById(i)}
+function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
+var S=["s-role","s-form","s-quiz","s-end","s-pass","s-guru"];
+function go(id){S.forEach(function(x){$(x).classList.toggle("hide",x!==id)});window.scrollTo(0,0)}
+var nama="",kelas="",i=0,ans=["","","","",""],loc=[],nilai={},filt="all",pend=null;
+try{loc=JSON.parse(localStorage.getItem("es1loc")||"[]")}catch(e){loc=[]}
+try{nilai=JSON.parse(localStorage.getItem("es1nilai")||"{}")}catch(e){nilai={}}
+function sv(){try{localStorage.setItem("es1loc",JSON.stringify(loc));localStorage.setItem("es1nilai",JSON.stringify(nilai))}catch(e){}}
+
+document.querySelectorAll("[data-back]").forEach(function(b){b.onclick=function(){go("s-role")}});
+$("r-siswa").onclick=function(){go("s-form")};
+document.querySelectorAll(".kelas [data-k]").forEach(function(b){b.onclick=function(){
+  kelas=b.getAttribute("data-k");
+  document.querySelectorAll(".kelas [data-k]").forEach(function(x){x.classList.toggle("on",x===b)});
+  $("f-err").textContent="";
+}});
+$("nama").oninput=function(){$("f-err").textContent=""};
+$("mulai").onclick=function(){
+  var n=$("nama").value.trim();
+  if(!n){$("f-err").textContent="Tulis namamu dulu ya.";return}
+  if(!kelas){$("f-err").textContent="Pilih kelas 4A atau 4B.";return}
+  nama=n;i=0;ans=["","","","",""];go("s-quiz");render();
+};
+function render(){
+  var d=Q[i];
+  $("no").textContent="Soal "+(i+1)+" dari "+Q.length;
+  $("nm").textContent=nama;
+  $("pg").style.width=(i/Q.length*100)+"%";
+  $("pic").textContent=d.p;
+  $("q").textContent=d.q;
+  $("hint").textContent=d.h;
+  $("ta").value=ans[i];
+  $("q-err").textContent="";
+  cnt();
+  $("prev").style.visibility=i===0?"hidden":"visible";
+  $("next").textContent=i===Q.length-1?"Kirim jawaban":"Lanjut";
+}
+function cnt(){$("cnt").textContent=$("ta").value.length+" / 350"}
+$("ta").oninput=function(){ans[i]=this.value;cnt();$("q-err").textContent=""};
+$("prev").onclick=function(){ans[i]=$("ta").value;i--;render();window.scrollTo(0,0)};
+$("next").onclick=function(){
+  ans[i]=$("ta").value;
+  if(ans[i].trim().length<5){$("q-err").textContent="Tulis jawabanmu dulu ya (minimal beberapa kata).";return}
+  if(i<Q.length-1){i++;render();window.scrollTo(0,0)}else finish();
+};
+function mk(){return "ES1-"+btoa(unescape(encodeURIComponent(JSON.stringify([nama,kelas,ans,Date.now()]))))}
+function finish(){
+  $("who").textContent=nama+" · Kelas "+kelas;
+  $("kode").value=mk();$("salin").textContent="Salin kode";
+  go("s-end");
+}
+$("salin").onclick=function(){var k=$("kode");k.select();try{navigator.clipboard.writeText(k.value)}catch(e){try{document.execCommand("copy")}catch(x){}}$("salin").textContent="Tersalin ✓"};
+
+$("r-guru").onclick=function(){$("pw").value="";$("pw-err").textContent="";go("s-pass")};
+function cekPw(){
+  if($("pw").value==="guru123"){$("pw").value="";go("s-guru");drawG()}
+  else{$("pw-err").textContent="Password salah. Coba lagi."}
+}
+$("pw-ok").onclick=cekPw;
+$("pw").onkeydown=function(e){if(e.key==="Enter")cekPw()};
+$("pw").oninput=function(){$("pw-err").textContent=""};
+function dec(c){
+  try{
+    if(c.indexOf("ES1-")!==0)return null;
+    var o=JSON.parse(decodeURIComponent(escape(atob(c.slice(4)))));
+    if(!Array.isArray(o[2]))return null;
+    return {nama:String(o[0]),kelas:String(o[1]),jawaban:o[2],waktu:+o[3],key:c};
+  }catch(e){return null}
+}
+$("kd-ok").onclick=function(){
+  var ls=$("kd").value.split(/\s+/).filter(Boolean),bad=0;
+  ls.forEach(function(c){var r=dec(c);if(!r){bad++;return}if(!loc.some(function(x){return x.key===c}))loc.push(r)});
+  $("kd-err").textContent=bad?bad+" kode tidak bisa dibaca.":"";
+  $("kd").value="";sv();drawG();
+};
+document.querySelectorAll("[data-f]").forEach(function(b){b.onclick=function(){
+  filt=b.getAttribute("data-f");
+  document.querySelectorAll("[data-f]").forEach(function(x){x.classList.toggle("on",x===b)});drawG();
+}});
+function total(key){var n=nilai[key];if(!n)return null;var t=0,c=0;for(var k=0;k<Q.length;k++){if(typeof n[k]==="number"){t+=n[k];c++}}return c===Q.length?t:null}
+function drawG(){
+  var list=loc.filter(function(r){return filt==="all"||r.kelas===filt}).sort(function(a,b){return b.waktu-a.waktu});
+  var tot=0,dn=0;
+  list.forEach(function(r){var t=total(r.key);if(t!==null){tot+=t;dn++}});
+  $("g-n").textContent=list.length;$("g-d").textContent=dn;$("g-avg").textContent=dn?Math.round(tot/dn):0;
+  var box=$("g-list");box.innerHTML="";
+  if(!list.length)box.appendChild(el("p","muted","Belum ada jawaban. Tempel kode siswa di atas."));
+  list.forEach(function(r){
+    var row=el("div","row"),h=el("div","h"),l=el("span","",r.nama);
+    l.appendChild(el("span","tag",r.kelas));h.appendChild(l);
+    var t=total(r.key);
+    h.appendChild(el("span","",t===null?"belum dinilai":t+" / "+(MAX*Q.length)));
+    row.appendChild(h);
+    row.appendChild(el("div","muted",new Date(r.waktu).toLocaleString("id-ID")));
+    var dt=el("details"),sm=el("summary","","Lihat jawaban dan beri nilai");dt.appendChild(sm);
+    Q.forEach(function(d,k){
+      dt.appendChild(el("div","qs",(k+1)+". "+d.q));
+      dt.appendChild(el("div","jw",r.jawaban[k]?String(r.jawaban[k]):"(kosong)"));
+      dt.appendChild(el("div","pd","Pedoman: "+d.g));
+      var nl=el("div","nl"),lb=el("label","","Nilai (0-"+MAX+")");lb.style.margin="0";
+      var inp=document.createElement("input");inp.type="number";inp.min=0;inp.max=MAX;inp.inputMode="numeric";
+      var cur=nilai[r.key]&&nilai[r.key][k];if(typeof cur==="number")inp.value=cur;
+      inp.onchange=function(){
+        var v=parseInt(inp.value,10);
+        if(!nilai[r.key])nilai[r.key]=[];
+        if(isNaN(v)){delete nilai[r.key][k]}else{v=Math.max(0,Math.min(MAX,v));inp.value=v;nilai[r.key][k]=v}
+        sv();
+        var tt=total(r.key);h.lastChild.textContent=tt===null?"belum dinilai":tt+" / "+(MAX*Q.length);
+        var s=0,c=0;loc.forEach(function(x){if(filt==="all"||x.kelas===filt){var y=total(x.key);if(y!==null){s+=y;c++}}});
+        $("g-d").textContent=c;$("g-avg").textContent=c?Math.round(s/c):0;
+      };
+      lb.setAttribute("for","n"+r.key.slice(-6)+k);inp.id="n"+r.key.slice(-6)+k;
+      nl.appendChild(lb);nl.appendChild(inp);dt.appendChild(nl);
+    });
+    row.appendChild(dt);
+    var del=el("button","del","Hapus");
+    del.onclick=function(){
+      var id=r.key;
+      if(pend!==id){pend=id;del.textContent="Tekan lagi untuk menghapus";return}
+      pend=null;loc=loc.filter(function(x){return x.key!==r.key});delete nilai[r.key];sv();drawG();
+    };
+    row.appendChild(del);
+    box.appendChild(row);
+  });
+}
+</script>
+</body>
+</html>
